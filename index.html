@@ -1,64 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="./styles/styles.css">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-        <title>Home</title>
-    </head>
-    <body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Boussad's portfolio: Computer Science student. Projects and contact.">
+    <meta name="theme-color" content="#0e0f12">
+    <title>Home</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="apple-touch-icon" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Martian+Mono:wght@400..700&display=swap">
 
-        
-        <div class="navigation_bar">
-            <nav>
-                <ul id="navigation_list">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="projects.html">Projects</a></li>
-                    <li><a href="contact_me.html">Contact Me</a></li>
-                </ul>
-            </nav>
-        </div>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
 
-            
-        <div class="content">
-            <div id="title">
-                <h1>Welcome!</h1>
-            </div>
+    <header class="tmux">
+        <a class="session" href="index.html">[DecimalByte]</a>
+        <nav aria-label="Main">
+            <ul id="navigation_list">
+                <li><a href="index.html" class="active" aria-current="page"><span class="idx">0:</span>home</a></li>
+                <li><a href="projects.html"><span class="idx">1:</span>projects</a></li>
+                <li><a href="contact_me.html"><span class="idx">2:</span>contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-            <div id="intro">
-                <div class="window-buttons">
-                    <span class="btn close"></span>
-                    <span class="btn minimize"></span>
-                    <span class="btn maximize"></span>
+    <main class="content">
+
+        <section class="hero tall">
+            <h1>
+                <span class="sr-only">Welcome!</span>
+                <span class="figlet" aria-hidden="true">                 _                                <span class="bang">_</span>
+__      __  ___ | |  ___   ___   _ __ ___    ___ <span class="bang">| |</span>
+\ \ /\ / / / _ \| | / __| / _ \ | '_ ` _ \  / _ \<span class="bang">| |</span>
+ \ V  V / |  __/| || (__ | (_) || | | | | ||  __/<span class="bang">|_|</span>
+  \_/\_/   \___||_| \___| \___/ |_| |_| |_| \___|<span class="bang">(_)</span></span>
+            </h1>
+        </section>
+
+        <div class="window-wrap">
+            <article class="window">
+
+                <div class="titlebar">
+                    <div class="window-buttons" aria-hidden="true">
+                        <span class="btn close"></span>
+                        <span class="btn minimize"></span>
+                        <span class="btn maximize"></span>
+                    </div>
+                    <span class="path">~/boussad/home</span>
+                    <span class="shell">bash</span>
                 </div>
-            
-                <h3><span>|</span> Home <span>|</span></h3>
 
-                <p><span style="font-size: 18px;">>_</span>&nbsp;<b>Hi there!</b> And welcome to my website. I'm Boussad
-                and I'm a dev... oops, I mean a Computer Science student who
-                is passionate about Computers, 
-                and my goal is to make a drastic change to the 
-                world of Technology. 
-                <br>
-                <i style="color: rgb(91, 90, 90);">I'm pretty optimistic about it too!</i>
-                <br><br>
-                Anyways, if you want to see what i've been working on, click on the projects tab
-                to see all the projects I've been involved in, aswell as 
-                the ones I'm currently contributing to :)
-                </p>
+                <div class="window-body">
+                    <p class="cmd" aria-hidden="true"><span class="prompt">&gt;_</span>cat about_me.txt</p>
 
-            </div>
+                    <div class="output">
+                        <h2 class="label"><span>|</span> Home <span>|</span></h2>
 
+                        <p class="intro-text">
+                            <b>Hi there!</b> And welcome to my website. I'm Boussad and I'm a
+                            <span class="oops">dev</span>... oops, I mean a Computer Science student who is
+                            passionate about Computers, and my goal is to make a drastic change to the
+                            world of Technology.
+                            <span class="aside">I'm pretty optimistic about it too!</span>
+                            <span class="gap"></span>
+                            Anyways, if you want to see what I've been working on, click on the projects tab
+                            to see all the projects I've been involved in, as well as the ones I'm currently
+                            contributing to :)
+                        </p>
+
+                        <div class="actions">
+                            <a class="term-btn primary" href="projects.html">
+                                <span class="sigil">$</span> cd ./projects <span class="arrow" aria-hidden="true">&rarr;</span>
+                            </a>
+                            <a class="term-btn" href="contact_me.html">
+                                <span class="sigil">$</span> ./contact_me
+                            </a>
+                        </div>
+
+                        <p class="cmd next" aria-hidden="true"><span class="prompt">&gt;_</span><span class="caret"></span></p>
+                    </div>
+                </div>
+
+                <div class="statusline" aria-hidden="true">
+                    <div class="left">
+                        <span class="mode">NORMAL</span>
+                        <span class="file">about_me.txt</span>
+                    </div>
+                    <div class="right">
+                        <span class="hide-sm">utf-8</span>
+                        <span class="hide-sm">unix</span>
+                        <span class="pos">ln 12, col 1</span>
+                    </div>
+                </div>
+
+            </article>
         </div>
 
-        <footer>
-            <p>
-                &copy;2025 Dilem Boussad | All Rights Reserved
-            </p>
-        </footer>        
-        
-    </body>
+    </main>
+
+    <footer class="manfoot">
+        <span class="man"></span>
+        <p class="center">&copy;2026 DILEM Boussad | All Rights Reserved</p>
+    </footer>
+
+</body>
 </html>

@@ -1,84 +1,129 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="./styles/styles.css">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-        <title>Projects</title>
-    </head>
-    <body>
-        
-        <div class="navigation_bar">
-            <nav>
-                <ul id="navigation_list">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="projects.html">Projects</a></li>
-                    <li><a href="contact_me.html">Contact Me</a></li>
-                </ul>
-            </nav>
-        </div>
-        
-        <div class="content">
-            <div id="title">
-                <h1>Projects...</h1>
-            </div>
-            <div id="intro">
-                <div class="window-buttons">
-                    <span class="btn close"></span>
-                    <span class="btn minimize"></span>
-                    <span class="btn maximize"></span>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projects by Boussad, Computer Science student.">
+    <meta name="theme-color" content="#0e0f12">
+    <title>Projects</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="apple-touch-icon" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Martian+Mono:wght@400..700&display=swap">
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body>
+
+    <header class="tmux">
+        <a class="session" href="index.html">[DecimalByte]</a>
+        <nav aria-label="Main">
+            <ul id="navigation_list">
+                <li><a href="index.html"><span class="idx">0:</span>home</a></li>
+                <li><a href="projects.html" class="active" aria-current="page"><span class="idx">1:</span>projects</a></li>
+                <li><a href="contact_me.html"><span class="idx">2:</span>contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content">
+
+        <section class="hero tall">
+            <h1>
+                <span class="sr-only">Projects</span>
+                <span class="figlet" aria-hidden="true">                       _              _
+ _ __   _ __   ___    (_)  ___   ___ | |_  ___
+| '_ \ | '__| / _ \   | | / _ \ / __|| __|/ __|
+| |_) || |   | (_) |  | ||  __/| (__ | |_ \__ \
+| .__/ |_|    \___/  _/ | \___| \___| \__||___/<span class="bang"> _  _  _</span>
+|_|                 |__/                       <span class="bang">(_)(_)(_)</span></span>
+            </h1>
+        </section>
+
+        <div class="window-wrap">
+            <article class="window">
+
+                <div class="titlebar">
+                    <div class="window-buttons" aria-hidden="true">
+                        <span class="btn close"></span>
+                        <span class="btn minimize"></span>
+                        <span class="btn maximize"></span>
+                    </div>
+                    <span class="path">~/boussad/projects</span>
+                    <span class="shell">bash</span>
                 </div>
-                <h3>
-                    <span>|</span> My Projects <span>|</span>
-                </h3>
 
-                <h4 class="projects_showcase">
-                    <img class="image_container" src="./images/github-mark.png">
-                    <a href="https://www.github.com/DecimalByte">
-                        <u>Click here to view all of my projects on GitHub!</u>
+                <div class="window-body">
+                    <p class="cmd" aria-hidden="true"><span class="prompt">&gt;_</span>ls ~/projects</p>
+
+                    <h2 class="label"><span>|</span> My Projects <span>|</span></h2>
+
+                    <a class="gh-link" href="https://www.github.com/DecimalByte">
+                        <img src="./images/github-mark.png" alt="">
+                        Click here to view all of my projects on GitHub!
                     </a>
-                </h4>
-                <p>
-                    <i style="color: blue;">still alot more to come...</i>
-                    <br><br>
+                    <span class="aside">still a lot more to come...</span>
 
-                    
-                    <span style="font-size: 18px;">>_</span>&nbsp;
-                    <a href="https://github.com/MRVNY/MemoireFlottante"><i><b>Memoire Flottante - 2025</b></i></a>
-                    <br>
-                    A game programmed in Unity (C#), that features a protagonist wandering cities and countries for five years, studying, 
-                    working, and living without roots, initially embracing the freedom, but gradually haunted by 
-                    an unnamed emotion. One strange night, buried memories resurface through a vivid dream, 
-                    pulling them back to confront their unmoored past.
-                    <br><br>
-                    
-                    
-                    <span style="font-size: 18px;">>_</span>&nbsp;
-                    <a href="https://github.com/DecimalByte/CryptIt"><i><b>CryptIt! - 2022</b></i></a>
-                    <br>
-                    A very basic GUI Python application for encrypting and decrypting
-                    text using Caeser or ROT13 ciphers. Built with Tkinter, it offers
-                    a user-friendly way to experiment with basic cryptography technqiues.
-                    <br><br>
-                    <i>Features:</i>
-                    <ul>
-                        <li>Encrypt and decrypt text using Caeser Cipher.</li>
-                        <li>Encrypt and decrypt text using ROT13 Cipher.</li>
-                        <li>User-friendly GUI built with Tkinter.</li>
-                        <li>Real-time output display.</li>
-                        <li>Adjustable shift value for Caeser Cipher.</li>
-                    </ul>
-                </p>
-            </div>
+                    <section class="project">
+                        <h3><span class="prompt">&gt;_</span><a href="https://github.com/MRVNY/MemoireFlottante">Memoire Flottante</a><span class="year">2025</span></h3>
+                        <p>
+                            A game programmed in Unity (C#), that features a protagonist wandering cities and
+                            countries for five years, studying, working, and living without roots, initially
+                            embracing the freedom, but gradually haunted by an unnamed emotion. One strange night,
+                            buried memories resurface through a vivid dream, pulling them back to confront their
+                            unmoored past.
+                        </p>
+                    </section>
+
+                    <section class="project">
+                        <h3><span class="prompt">&gt;_</span><a href="https://github.com/DecimalByte/CryptIt">CryptIt!</a><span class="year">2022</span></h3>
+                        <p>
+                            A very basic GUI Python application for encrypting and decrypting text using Caesar
+                            or ROT13 ciphers. Built with Tkinter, it offers a user-friendly way to experiment
+                            with basic cryptography techniques.
+                        </p>
+                        <ul>
+                            <li>Encrypt and decrypt text using Caesar Cipher.</li>
+                            <li>Encrypt and decrypt text using ROT13 Cipher.</li>
+                            <li>User-friendly GUI built with Tkinter.</li>
+                            <li>Real-time output display.</li>
+                            <li>Adjustable shift value for Caesar Cipher.</li>
+                        </ul>
+                    </section>
+
+                    <div class="actions">
+                        <a class="term-btn primary" href="contact_me.html">
+                            <span class="sigil">$</span> ./contact_me <span class="arrow" aria-hidden="true">&rarr;</span>
+                        </a>
+                        <a class="term-btn" href="index.html">
+                            <span class="sigil">$</span> cd ~
+                        </a>
+                    </div>
+
+                    <p class="cmd next" aria-hidden="true"><span class="prompt">&gt;_</span><span class="caret"></span></p>
+                </div>
+
+                <div class="statusline" aria-hidden="true">
+                    <div class="left">
+                        <span class="mode">NORMAL</span>
+                        <span class="file">projects/</span>
+                    </div>
+                    <div class="right">
+                        <span class="hide-sm">utf-8</span>
+                        <span class="hide-sm">unix</span>
+                        <span class="pos">ln 2, col 1</span>
+                    </div>
+                </div>
+
+            </article>
         </div>
-        <footer>
-            <p>
-                &copy;2025 Dilem Boussad | All Rights Reserved
-            </p>
-        </footer>
-        
-    </body>
+
+    </main>
+
+    <footer class="manfoot">
+        <span class="man"></span>
+        <p class="center">&copy;2026 DILEM Boussad | All Rights Reserved</p>
+    </footer>
+
+</body>
 </html>

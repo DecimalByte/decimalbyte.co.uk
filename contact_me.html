@@ -1,66 +1,108 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="./styles/styles.css">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-        <title>Contact Me</title>
-    </head>
-    <body>
-        
-        <div class="navigation_bar">
-            <nav>
-                <ul id="navigation_list">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="projects.html">Projects</a></li>
-                    <li><a href="contact_me.html">Contact Me</a></li>
-                </ul>
-            </nav>
-        </div>
-        
-        <div class="content">
-            <div id="title">
-                <h1>Contact Me</h1>
-            </div>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0e0f12">
+    <meta name="description" content="Contact details for Boussad, Computer Science student.">
+    <title>Contact</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="apple-touch-icon" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Martian+Mono:wght@400..700&display=swap">
+    <link rel="stylesheet" href="./styles/styles.css">
+</head>
+<body>
 
-            <div id="intro">
-                <div class="window-buttons">
-                    <span class="btn close"></span>
-                    <span class="btn minimize"></span>
-                    <span class="btn maximize"></span>
+    <header class="tmux">
+        <a class="session" href="index.html">[DecimalByte]</a>
+        <nav aria-label="Main">
+            <ul id="navigation_list">
+                <li><a href="index.html"><span class="idx">0:</span>home</a></li>
+                <li><a href="projects.html"><span class="idx">1:</span>projects</a></li>
+                <li><a href="contact_me.html" class="active" aria-current="page"><span class="idx">2:</span>contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="content">
+
+        <section class="hero tall">
+            <h1>
+                <span class="sr-only">Contact Me</span>
+                <span class="figlet" aria-hidden="true">                     _                 _
+  ___   ___   _ __  | |_   __ _   ___ | |_    _ __ ___    ___
+ / __| / _ \ | '_ \ | __| / _` | / __|| __|  | '_ ` _ \  / _ \
+| (__ | (_) || | | || |_ | (_| || (__ | |_   | | | | | ||  __/
+ \___| \___/ |_| |_| \__| \__,_| \___| \__|  |_| |_| |_| \___|</span>
+            </h1>
+        </section>
+
+        <div class="window-wrap">
+            <article class="window">
+
+                <div class="titlebar">
+                    <div class="window-buttons" aria-hidden="true">
+                        <span class="btn close"></span>
+                        <span class="btn minimize"></span>
+                        <span class="btn maximize"></span>
+                    </div>
+                    <span class="path">~/boussad/contact</span>
+                    <span class="shell">bash</span>
                 </div>
-            
-                <h3><span>|</span> Contact Me <span>|</span></h3>
 
-                <p id="contact_me_intro">
-                    <img class="image_container" src="./images/linkedin_logo.png">
-                    <br>
-                    Linkedin: <a href="https://www.linkedin.com/in/boussad-dilem/">Boussad DILEM</a>
-                </p>
-                <p id="contact_me_intro">
-                    <img class="image_container" src="./images/mail.png">
-                    <br>
-                    E-mail: dilem2524@gmail.com
-                </p>
-                <p id="contact_me_intro">
-                    <img class="image_container" src="./images/discord_logo.png">
-                    <br>
-                    Discord: @markdownmello
-                </p>
-                
-            </div>
+                <div class="window-body">
+                    <p class="cmd" aria-hidden="true"><span class="prompt">&gt;_</span>cat contact.txt</p>
 
+                    <h2 class="label"><span>|</span> Contact Me <span>|</span></h2>
+
+                    <ul class="contact-list">
+                        <li>
+                            <img src="./images/linkedin_logo.png" alt="">
+                            <span class="key">LinkedIn</span>
+                            <a href="https://www.linkedin.com/in/boussad-dilem">Boussad DILEM</a>
+                        </li>
+                        <li>
+                            <img src="./images/discord_logo.png" alt="">
+                            <span class="key">Discord</span>
+                            <b>@markdownmello</b>
+                        </li>
+                    </ul>
+
+                    <div class="actions">
+                        <a class="term-btn primary" href="projects.html">
+                            <span class="sigil">$</span> cd ./projects <span class="arrow" aria-hidden="true">&rarr;</span>
+                        </a>
+                        <a class="term-btn" href="index.html">
+                            <span class="sigil">$</span> cd ~
+                        </a>
+                    </div>
+
+                    <p class="cmd next" aria-hidden="true"><span class="prompt">&gt;_</span><span class="caret"></span></p>
+                </div>
+
+                <div class="statusline" aria-hidden="true">
+                    <div class="left">
+                        <span class="mode">NORMAL</span>
+                        <span class="file">contact.txt</span>
+                    </div>
+                    <div class="right">
+                        <span class="hide-sm">utf-8</span>
+                        <span class="hide-sm">unix</span>
+                        <span class="pos">ln 3, col 1</span>
+                    </div>
+                </div>
+
+            </article>
         </div>
-        
 
-        <footer>
-            <p>
-                &copy;2025 Dilem Boussad | All Rights Reserved
-            </p>
-        </footer>
-        
-    </body>
+    </main>
+
+    <footer class="manfoot">
+        <span class="man"></span>
+        <p class="center">&copy;2026 DILEM Boussad | All Rights Reserved</p>
+    </footer>
+
+</body>
 </html>
