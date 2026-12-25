@@ -262,22 +262,6 @@ a:focus-visible {
     transition: opacity .15s;
 }
 
-.close::after {
-    content: "×";
-}
-
-.minimize::after {
-    content: "−";
-}
-
-.maximize::after {
-    content: "+";
-}
-
-.window-buttons:hover .btn::after {
-    opacity: 1;
-}
-
 .window-body {
     padding: 22px 50px 30px;
 }
